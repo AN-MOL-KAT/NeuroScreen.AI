@@ -1,0 +1,10 @@
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+joblib>=1.4
+opencv-python>=4.10
+ultralytics>=8.3
+torch>=2.3
+streamlit>=1.37
+matplotlib>=3.9

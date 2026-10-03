@@ -1,0 +1,90 @@
+================================================================================
+NeuroBehaviour Analysis Report
+================================================================================
+
+VIDEO INFORMATION
+------------------------------------------------------------
+Filename          : 9accb9da_normal_sample.mp4
+FPS               : 23.98
+Frames            : 164
+Width             : 768
+Height            : 432
+Duration          : 6.84 sec
+
+OVERALL SUMMARY
+------------------------------------------------------------
+People Detected       : 1
+High Activity         : 1
+Medium Activity       : 0
+Low Activity          : 0
+Falls Detected        : 0
+Average ADHD Score    : 7.00
+Average Autism Score  : 0.00
+Average Attention     : 79.77
+
+================================================================================
+PERSON ID : 1
+================================================================================
+
+MOTION ANALYSIS
+------------------------------------------------------------
+Distance Travelled : 665.86
+Average Speed      : 6.79
+Current Speed      : 16.12
+Acceleration       : 3.96
+Direction Changes  : 26
+Idle Duration      : 0.00 sec
+
+ACTIVITY
+------------------------------------------------------------
+Activity Level : HIGH
+Current State  : RUNNING
+Wandering      : False
+Walking Frames : 37
+Running Frames : 50
+Standing Frames: 11
+Sitting Frames : 0
+
+FALL ANALYSIS
+------------------------------------------------------------
+Fall Detected : False
+Recovered     : False
+Lying Time    : 0.00 sec
+
+ADHD ANALYSIS
+------------------------------------------------------------
+Score : 7.00
+Risk  : MODERATE ADHD INDICATORS
+
+AUTISM ANALYSIS
+------------------------------------------------------------
+Score : 0.00
+Risk  : LOW AUTISM INDICATORS
+
+FACE BEHAVIOUR
+------------------------------------------------------------
+Face Visible (%) : 100.00
+Head Orientation : FORWARD
+Looking Away     : 4.05 sec
+
+EYE BEHAVIOUR
+------------------------------------------------------------
+EAR                  : 0.500
+Blink Count          : 0
+Blink Rate           : 0.00/min
+Eyes Closed Duration : 0.00 sec
+
+HAND BEHAVIOUR
+------------------------------------------------------------
+Hands Visible (%)     : 100.00
+Hand Count            : 2
+Hand Motion           : 96.76
+Face Touch Count      : 0
+Hand Flapping Frames  : 98
+Repetitive Movements  : 98
+
+ATTENTION
+------------------------------------------------------------
+Attention Score : 79.77
+Gaze Direction  : CENTER
+

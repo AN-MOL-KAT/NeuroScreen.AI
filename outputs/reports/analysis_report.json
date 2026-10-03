@@ -1,0 +1,289 @@
+{
+  "title": "Integrated Neurodevelopmental Surveillance & Biomechanical Analysis Report",
+  "video_file": "9accb9da_normal_sample.mp4",
+  "disclaimer": "Model Prediction / Experimental Screening Result. Research only; not a clinical medical diagnosis.",
+  "final_evaluation": {
+    "multimodal_status": "Trained Gait Model (Random Forest) + Behavioural Scoring Engine (Audio Track Unverified / Silent)",
+    "predicted_class": "ADHD",
+    "confidence_pct": 47.1,
+    "probabilities": {
+      "ADHD": 47.1,
+      "Normal": 13.4,
+      "ASD": 39.5
+    },
+    "module_evaluations": {
+      "gait": {
+        "model": "Random Forest (clinical_gait_dataset)",
+        "prediction": "ASD",
+        "probabilities": {
+          "ADHD": 39.46,
+          "ASD": 60.54,
+          "Normal": 0.0
+        }
+      },
+      "audio": {
+        "model": "AudioCNN (audio_cnn.pth)",
+        "status": "Unverified (No Audio Detected)",
+        "prediction": "Unverified (No Audio)",
+        "confidence": 0.0,
+        "probabilities": {}
+      },
+      "behavioural": {
+        "model": "ADHD & Autism Rule-Based Clinical Engines",
+        "adhd_label": "MODERATE ADHD INDICATORS",
+        "autism_label": "LOW AUTISM INDICATORS",
+        "calibrated_probabilities": {
+          "ADHD": 51.85185185185185,
+          "ASD": 0.0,
+          "Normal": 48.148148148148145
+        }
+      }
+    }
+  },
+  "behavioural_analysis": {
+    "parameters": {
+      "people_detected": 1,
+      "high_activity_count": 1,
+      "medium_activity_count": 0,
+      "low_activity_count": 0,
+      "falls_detected": 0,
+      "average_adhd_score": 7.0,
+      "average_autism_score": 0.0,
+      "average_attention_score": 79.77,
+      "person_id": 1,
+      "total_distance_px": 665.86,
+      "average_speed_px_frame": 6.79,
+      "current_speed_px_frame": 16.12,
+      "acceleration_px_frame2": 3.96,
+      "direction_changes": 26,
+      "idle_duration_s": 0.0,
+      "activity_level": "HIGH",
+      "current_state": "RUNNING",
+      "is_wandering": false,
+      "walking_frames": 37,
+      "running_frames": 50,
+      "standing_frames": 11,
+      "sitting_frames": 0,
+      "fall_detected": false,
+      "fall_recovered": false,
+      "lying_duration_s": 0.0,
+      "adhd_score": 7.0,
+      "adhd_label": "MODERATE ADHD INDICATORS",
+      "autism_score": 0.0,
+      "autism_label": "LOW AUTISM INDICATORS",
+      "face_detected": true,
+      "face_visibility_pct": 100.0,
+      "head_orientation": "FORWARD",
+      "looking_away_duration_s": 4.05,
+      "eye_aspect_ratio": 0.5,
+      "blink_count": 0,
+      "blink_rate_per_min": 0.0,
+      "eyes_closed_duration_s": 0.0,
+      "hand_visibility_pct": 100.0,
+      "hand_count": 2,
+      "hand_motion_px": 96.76,
+      "face_touch_count": 0,
+      "hand_flapping_frames": 98,
+      "repetitive_hand_movements": 98,
+      "attention_score": 79.77,
+      "gaze_direction": "CENTER"
+    },
+    "summary": {
+      "people_detected": 1,
+      "activity": {
+        "high": 1,
+        "medium": 0,
+        "low": 0
+      },
+      "falls_detected": 0,
+      "average_adhd_score": 7.0,
+      "average_autism_score": 0.0,
+      "average_attention_score": 79.77481234361969
+    },
+    "graphs": {
+      "activity_over_time": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\behavioural\\graphs\\activity_over_time.png",
+      "movement_dynamics": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\behavioural\\graphs\\movement_dynamics.png",
+      "gaze_attention": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\behavioural\\graphs\\gaze_attention.png",
+      "hand_behavior": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\behavioural\\graphs\\hand_behavior.png"
+    }
+  },
+  "gait_analysis": {
+    "clinical_15_features": {
+      "Walking_Speed_m_s": 0.636,
+      "Cadence_steps_min": 52.63,
+      "Step_Length_cm": 72.46,
+      "Stride_Length_cm": 144.93,
+      "Step_Time_s": 0.601,
+      "Gait_Cycle_Time_s": 1.201,
+      "Stance_Time_s": 0.721,
+      "Swing_Time_s": 0.48,
+      "Double_Support_Time_s": 0.24,
+      "Step_Width_cm": 25.0,
+      "Toe_Out_Angle_deg": 0.0,
+      "Stride_Time_CV_percent": 12.88,
+      "Stride_Length_CV_percent": 11.82,
+      "Step_Length_CV_percent": 12.44,
+      "Velocity_CV_percent": 48.61
+    },
+    "kinematic_biomarkers": {
+      "start_point_px": [
+        0,
+        222
+      ],
+      "end_point_px": [
+        765,
+        189
+      ],
+      "start_frame": 0,
+      "walking_distance_m": 4.35,
+      "net_displacement_m": 3.9,
+      "walking_time_s": 6.84,
+      "number_of_steps": 6,
+      "cadence_spm": 52.63,
+      "walking_speed_mps": 0.64,
+      "gait_cycle_time_s": 1.2,
+      "stride_length_m": 1.45,
+      "step_length_m": 0.72,
+      "stance_time_s": 0.72,
+      "swing_time_s": 0.48,
+      "toe_strike_ratio": 0.0,
+      "mean_contact_pitch_deg": 0.0,
+      "knee_rom_mean_deg": 40.28,
+      "hip_rom_mean_deg": 163.63,
+      "arm_carriage_elevation": 0.024,
+      "arm_swing_asymmetry_pct": 0.46,
+      "stride_time_cv_pct": 12.88,
+      "step_length_cv_pct": 12.44,
+      "velocity_cv_pct": 48.61,
+      "upper_body_jerk_mean": 25.01,
+      "path_tortuosity": 1.209,
+      "postural_sway_velocity": 0.825
+    },
+    "model_prediction": {
+      "predicted_class": "ASD",
+      "confidence_pct": 60.54,
+      "probabilities": {
+        "ADHD": 39.46,
+        "ASD": 60.54,
+        "Normal": 0.0
+      }
+    },
+    "graphs": {
+      "trajectory_2d": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\gait\\graphs\\gait_trajectory_2d.png",
+      "cumulative_distance": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\gait\\graphs\\gait_cumulative_distance.png",
+      "parameters_summary": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\gait\\graphs\\gait_parameters_summary.png"
+    }
+  },
+  "audio_analysis": {
+    "audio_present": false,
+    "verification_status": "Unverified (No Audio)",
+    "message": "Audio track is silent or below audible threshold (Peak Amp: 0.000000, RMS: 0.000000). No vocal signal detected.",
+    "acoustic_43_features": {},
+    "time_series_metrics": {},
+    "model_prediction": {
+      "predicted_class": "Unverified (No Audio)",
+      "confidence": 0.0,
+      "confidence_pct": 0.0,
+      "probabilities": {
+        "ADHD_like": 0.0,
+        "Autism_like": 0.0,
+        "Normal": 0.0
+      }
+    },
+    "graphs": {}
+  },
+  "fusion": {
+    "feature_counts": {
+      "behavioural": 45,
+      "gait": 39,
+      "audio": 0,
+      "total": 84
+    },
+    "combined_features": {
+      "beh_people_detected": 1,
+      "beh_high_activity_count": 1,
+      "beh_medium_activity_count": 0,
+      "beh_low_activity_count": 0,
+      "beh_falls_detected": 0,
+      "beh_average_adhd_score": 7.0,
+      "beh_average_autism_score": 0.0,
+      "beh_average_attention_score": 79.77,
+      "beh_person_id": 1,
+      "beh_total_distance_px": 665.86,
+      "beh_average_speed_px_frame": 6.79,
+      "beh_current_speed_px_frame": 16.12,
+      "beh_acceleration_px_frame2": 3.96,
+      "beh_direction_changes": 26,
+      "beh_idle_duration_s": 0.0,
+      "beh_activity_level": "HIGH",
+      "beh_current_state": "RUNNING",
+      "beh_is_wandering": false,
+      "beh_walking_frames": 37,
+      "beh_running_frames": 50,
+      "beh_standing_frames": 11,
+      "beh_sitting_frames": 0,
+      "beh_fall_detected": false,
+      "beh_fall_recovered": false,
+      "beh_lying_duration_s": 0.0,
+      "beh_adhd_score": 7.0,
+      "beh_adhd_label": "MODERATE ADHD INDICATORS",
+      "beh_autism_score": 0.0,
+      "beh_autism_label": "LOW AUTISM INDICATORS",
+      "beh_face_detected": true,
+      "beh_face_visibility_pct": 100.0,
+      "beh_head_orientation": "FORWARD",
+      "beh_looking_away_duration_s": 4.05,
+      "beh_eye_aspect_ratio": 0.5,
+      "beh_blink_count": 0,
+      "beh_blink_rate_per_min": 0.0,
+      "beh_eyes_closed_duration_s": 0.0,
+      "beh_hand_visibility_pct": 100.0,
+      "beh_hand_count": 2,
+      "beh_hand_motion_px": 96.76,
+      "beh_face_touch_count": 0,
+      "beh_hand_flapping_frames": 98,
+      "beh_repetitive_hand_movements": 98,
+      "beh_attention_score": 79.77,
+      "beh_gaze_direction": "CENTER",
+      "gait_Walking_Speed_m_s": 0.636,
+      "gait_Cadence_steps_min": 52.63,
+      "gait_Step_Length_cm": 72.46,
+      "gait_Stride_Length_cm": 144.93,
+      "gait_Step_Time_s": 0.601,
+      "gait_Gait_Cycle_Time_s": 1.201,
+      "gait_Stance_Time_s": 0.721,
+      "gait_Swing_Time_s": 0.48,
+      "gait_Double_Support_Time_s": 0.24,
+      "gait_Step_Width_cm": 25.0,
+      "gait_Toe_Out_Angle_deg": 0.0,
+      "gait_Stride_Time_CV_percent": 12.88,
+      "gait_Stride_Length_CV_percent": 11.82,
+      "gait_Step_Length_CV_percent": 12.44,
+      "gait_Velocity_CV_percent": 48.61,
+      "gait_start_frame": 0,
+      "gait_walking_distance_m": 4.35,
+      "gait_net_displacement_m": 3.9,
+      "gait_walking_time_s": 6.84,
+      "gait_number_of_steps": 6,
+      "gait_cadence_spm": 52.63,
+      "gait_walking_speed_mps": 0.64,
+      "gait_gait_cycle_time_s": 1.2,
+      "gait_stride_length_m": 1.45,
+      "gait_step_length_m": 0.72,
+      "gait_stance_time_s": 0.72,
+      "gait_swing_time_s": 0.48,
+      "gait_toe_strike_ratio": 0.0,
+      "gait_mean_contact_pitch_deg": 0.0,
+      "gait_knee_rom_mean_deg": 40.28,
+      "gait_hip_rom_mean_deg": 163.63,
+      "gait_arm_carriage_elevation": 0.024,
+      "gait_arm_swing_asymmetry_pct": 0.46,
+      "gait_stride_time_cv_pct": 12.88,
+      "gait_step_length_cv_pct": 12.44,
+      "gait_velocity_cv_pct": 48.61,
+      "gait_upper_body_jerk_mean": 25.01,
+      "gait_path_tortuosity": 1.209,
+      "gait_postural_sway_velocity": 0.825
+    }
+  }
+}

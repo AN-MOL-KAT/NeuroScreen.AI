@@ -1,0 +1,37 @@
+{
+  "dataset_name": "Clinical Gait Analysis Dataset for ASD & ADHD Detection",
+  "total_samples": 300,
+  "classes": {
+    "TD": "Typically Developing (Normal Control) - 100 samples",
+    "ASD": "Autism Spectrum Disorder - 100 samples",
+    "ADHD": "Attention Deficit Hyperactivity Disorder - 100 samples"
+  },
+  "feature_count": 22,
+  "train_samples": 240,
+  "test_samples": 60,
+  "columns": [
+    "walking_distance_m",
+    "walking_time_s",
+    "number_of_steps",
+    "cadence_spm",
+    "walking_speed_mps",
+    "gait_cycle_time_s",
+    "stride_length_m",
+    "step_length_m",
+    "stance_time_s",
+    "swing_time_s",
+    "toe_strike_ratio",
+    "mean_contact_pitch_deg",
+    "knee_rom_mean_deg",
+    "hip_rom_mean_deg",
+    "arm_carriage_elevation",
+    "arm_swing_asymmetry_pct",
+    "stride_time_cv_pct",
+    "step_length_cv_pct",
+    "velocity_cv_pct",
+    "upper_body_jerk_mean",
+    "path_tortuosity",
+    "postural_sway_velocity",
+    "label"
+  ]
+}

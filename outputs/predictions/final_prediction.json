@@ -1,0 +1,51 @@
+{
+  "evaluation_title": "Model Prediction / Experimental Screening Result",
+  "disclaimer": "This is an experimental research screening result based on existing project models. It is not a clinical diagnosis.",
+  "multimodal_status": "Trained Gait Model (Random Forest) + Behavioural Scoring Engine (Audio Track Unverified / Silent)",
+  "predicted_class": "ADHD",
+  "confidence_pct": 47.1,
+  "probabilities": {
+    "ADHD": 47.1,
+    "Normal": 13.4,
+    "ASD": 39.5
+  },
+  "module_evaluations": {
+    "gait": {
+      "model": "Random Forest (clinical_gait_dataset)",
+      "prediction": "ASD",
+      "probabilities": {
+        "ADHD": 39.46,
+        "ASD": 60.54,
+        "Normal": 0.0
+      }
+    },
+    "audio": {
+      "model": "AudioCNN (audio_cnn.pth)",
+      "status": "Unverified (No Audio Detected)",
+      "prediction": "Unverified (No Audio)",
+      "confidence": 0.0,
+      "probabilities": {}
+    },
+    "behavioural": {
+      "model": "ADHD & Autism Rule-Based Clinical Engines",
+      "adhd_label": "MODERATE ADHD INDICATORS",
+      "autism_label": "LOW AUTISM INDICATORS",
+      "calibrated_probabilities": {
+        "ADHD": 51.85185185185185,
+        "ASD": 0.0,
+        "Normal": 48.148148148148145
+      }
+    }
+  },
+  "feature_counts": {
+    "behavioural": 45,
+    "gait": 39,
+    "audio": 0,
+    "total": 84
+  },
+  "output_files": {
+    "combined_features_csv": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\fusion\\combined_features.csv",
+    "combined_features_json": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\fusion\\combined_features.json",
+    "final_prediction_json": "outputs\\predictions\\final_prediction.json"
+  }
+}

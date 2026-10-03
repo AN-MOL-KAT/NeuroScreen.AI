@@ -1,0 +1,2382 @@
+{
+    "project": {
+        "name": "NeuroBehaviour-Analysis",
+        "description": "Behavioural Analysis using Surveillance Videos",
+        "version": "1.0"
+    },
+    "analysis": {
+        "video": {
+            "filename": "9accb9da_normal_sample.mp4",
+            "fps": 23.98,
+            "frame_count": 164,
+            "width": 768,
+            "height": 432,
+            "duration_seconds": 6.84
+        },
+        "summary": {
+            "people_detected": 1,
+            "activity": {
+                "high": 1,
+                "medium": 0,
+                "low": 0
+            },
+            "falls_detected": 0,
+            "average_adhd_score": 7.0,
+            "average_autism_score": 0.0,
+            "average_attention_score": 79.77481234361969
+        },
+        "people": {
+            "1": {
+                "person_id": 1,
+                "tracking": {
+                    "total_frames": 99,
+                    "positions_count": 30,
+                    "face_detected": true
+                },
+                "motion": {
+                    "distance": 665.8606536066998,
+                    "average_speed": 6.794496465374487,
+                    "current_speed": 16.1245154965971,
+                    "acceleration": 3.9589904360006596,
+                    "direction_changes": 26,
+                    "idle_duration": 0.0
+                },
+                "activity": {
+                    "activity": "HIGH",
+                    "state": "RUNNING",
+                    "wandering": false,
+                    "walking_frames": 37,
+                    "running_frames": 50,
+                    "standing_frames": 11,
+                    "sitting_frames": 0
+                },
+                "fall": {
+                    "detected": false,
+                    "recovered": false,
+                    "lying_duration": 0.0,
+                    "fall_frame": null
+                },
+                "adhd": {
+                    "score": 7,
+                    "label": "MODERATE ADHD INDICATORS"
+                },
+                "autism": {
+                    "score": 0,
+                    "label": "LOW AUTISM INDICATORS"
+                },
+                "face": {
+                    "detected": true,
+                    "visibility": 100.0,
+                    "visible_frames": 99,
+                    "orientation": "FORWARD",
+                    "looking_away_duration": 4.045037531276063
+                },
+                "eyes": {
+                    "ear": 0.5,
+                    "blink_count": 0,
+                    "blink_rate": 0.0,
+                    "closed_duration": 0.0
+                },
+                "hands": {
+                    "visible_percent": 100.0,
+                    "hand_count": 2,
+                    "motion": 96.76474136094643,
+                    "face_touch": 0,
+                    "hand_flapping": 98,
+                    "repetitive_movements": 98
+                },
+                "attention": {
+                    "attention_score": 79.77481234361969,
+                    "gaze_direction": "CENTER"
+                },
+                "timeline": [
+                    {
+                        "frame": 30,
+                        "time_seconds": 1.2510425354462051,
+                        "speed": 0.0,
+                        "average_speed": 0.0,
+                        "acceleration": 0.0,
+                        "distance": 0.0,
+                        "activity": "LOW",
+                        "state": "UNKNOWN",
+                        "attention": 100.0,
+                        "gaze": "CENTER",
+                        "head_orientation": "FORWARD",
+                        "face_visibility": 100.0,
+                        "hand_motion": 0,
+                        "blink_rate": 0.0,
+                        "looking_away_duration": 0.0
+                    },
+                    {
+                        "frame": 50,
+                        "time_seconds": 2.085070892410342,
+                        "speed": 2.23606797749979,
+                        "average_speed": 6.675945530448056,
+                        "acceleration": 0.2360679774997898,
+                        "distance": 126.84296507851306,
+                        "activity": "HIGH",
+                        "state": "WALKING",
+                        "attention": 96.03836530442035,
+                        "gaze": "DOWN",
+                        "head_orientation": "DOWN",
+                        "face_visibility": 100.0,
+                        "hand_motion": 162.0,
+                        "blink_rate": 0.0,
+                        "looking_away_duration": 0.7923269391159299
+                    },
+                    {
+                        "frame": 60,
+                        "time_seconds": 2.5020850708924103,
+                        "speed": 13.038404810405298,
+                        "average_speed": 7.787292258140086,
+                        "acceleration": 3.983019672267881,
+                        "distance": 225.8314754860625,
+                        "activity": "HIGH",
+                        "state": "RUNNING",
+                        "attention": 93.95329441201001,
+                        "gaze": "DOWN",
+                        "head_orientation": "DOWN",
+                        "face_visibility": 100.0,
+                        "hand_motion": 148.0073525436772,
+                        "blink_rate": 0.0,
+                        "looking_away_duration": 1.2093411175979982
+                    },
+                    {
+                        "frame": 70,
+                        "time_seconds": 2.9190992493744785,
+                        "speed": 9.055385138137417,
+                        "average_speed": 7.235483241660009,
+                        "acceleration": 1.0553851381374173,
+                        "distance": 282.18384642474035,
+                        "activity": "HIGH",
+                        "state": "RUNNING",
+                        "attention": 91.86822351959967,
+                        "gaze": "DOWN",
+                        "head_orientation": "DOWN",
+                        "face_visibility": 100.0,
+                        "hand_motion": 163.00640999302556,
+                        "blink_rate": 0.0,
+                        "looking_away_duration": 1.6263552960800667
+                    },
+                    {
+                        "frame": 80,
+                        "time_seconds": 3.336113427856547,
+                        "speed": 2.23606797749979,
+                        "average_speed": 7.312510598932352,
+                        "acceleration": 0.8218544151266947,
+                        "distance": 358.31301934768527,
+                        "activity": "HIGH",
+                        "state": "WALKING",
+                        "attention": 89.78315262718932,
+                        "gaze": "DOWN",
+                        "head_orientation": "DOWN",
+                        "face_visibility": 100.0,
+                        "hand_motion": 183.0055553840984,
+                        "blink_rate": 0.0,
+                        "looking_away_duration": 2.043369474562135
+                    },
+                    {
+                        "frame": 90,
+                        "time_seconds": 3.7531276063386154,
+                        "speed": 13.038404810405298,
+                        "average_speed": 7.682825032082132,
+                        "acceleration": 2.5980983014947476,
+                        "distance": 453.2866768928458,
+                        "activity": "HIGH",
+                        "state": "RUNNING",
+                        "attention": 87.69808173477898,
+                        "gaze": "DOWN",
+                        "head_orientation": "DOWN",
+                        "face_visibility": 100.0,
+                        "hand_motion": 156.00704190430693,
+                        "blink_rate": 0.0,
+                        "looking_away_duration": 2.4603836530442034
+                    },
+                    {
+                        "frame": 100,
+                        "time_seconds": 4.170141784820684,
+                        "speed": 6.082762530298219,
+                        "average_speed": 7.176433282377716,
+                        "acceleration": 0.0,
+                        "distance": 495.1738964840624,
+                        "activity": "HIGH",
+                        "state": "RUNNING",
+                        "attention": 85.61301084236864,
+                        "gaze": "DOWN",
+                        "head_orientation": "DOWN",
+                        "face_visibility": 100.0,
+                        "hand_motion": 177.00581375697809,
+                        "blink_rate": 0.0,
+                        "looking_away_duration": 2.877397831526272
+                    },
+                    {
+                        "frame": 110,
+                        "time_seconds": 4.587155963302752,
+                        "speed": 1.0,
+                        "average_speed": 7.302361482937184,
+                        "acceleration": -3.1231056256176606,
+                        "distance": 576.8865571520375,
+                        "activity": "HIGH",
+                        "state": "STANDING",
+                        "attention": 83.5279399499583,
+                        "gaze": "DOWN",
+                        "head_orientation": "DOWN",
+                        "face_visibility": 100.0,
+                        "hand_motion": 178.0,
+                        "blink_rate": 0.0,
+                        "looking_away_duration": 3.2944120100083403
+                    },
+                    {
+                        "frame": 120,
+                        "time_seconds": 5.004170141784821,
+                        "speed": 4.47213595499958,
+                        "average_speed": 7.024781515365329,
+                        "acceleration": -1.3588159398457211,
+                        "distance": 625.2055548675143,
+                        "activity": "HIGH",
+                        "state": "WALKING",
+                        "attention": 81.44286905754797,
+                        "gaze": "DOWN",
+                        "head_orientation": "DOWN",
+                        "face_visibility": 100.0,
+                        "hand_motion": 127.0317380372777,
+                        "blink_rate": 0.0,
+                        "looking_away_duration": 3.7114261884904085
+                    }
+                ],
+                "events": [
+                    {
+                        "person_id": 1,
+                        "frame": 31,
+                        "time_seconds": 1.292743953294412,
+                        "type": "ACTIVITY_CHANGE",
+                        "description": "Activity changed from LOW to HIGH",
+                        "value": "HIGH"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 31,
+                        "time_seconds": 1.292743953294412,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from UNKNOWN to RUNNING",
+                        "value": "RUNNING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 31,
+                        "time_seconds": 1.292743953294412,
+                        "type": "GAZE_CHANGE",
+                        "description": "Gaze changed from CENTER to DOWN",
+                        "value": "DOWN"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 31,
+                        "time_seconds": 1.292743953294412,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 1
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 32,
+                        "time_seconds": 1.3344453711426187,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 2
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 33,
+                        "time_seconds": 1.3761467889908257,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from RUNNING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 33,
+                        "time_seconds": 1.3761467889908257,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 3
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 34,
+                        "time_seconds": 1.4178482068390326,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to STANDING",
+                        "value": "STANDING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 34,
+                        "time_seconds": 1.4178482068390326,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 4
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 35,
+                        "time_seconds": 1.4595496246872393,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from STANDING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 35,
+                        "time_seconds": 1.4595496246872393,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 5
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 36,
+                        "time_seconds": 1.5012510425354462,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 6
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 37,
+                        "time_seconds": 1.542952460383653,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 7
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 38,
+                        "time_seconds": 1.5846538782318598,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 8
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 39,
+                        "time_seconds": 1.6263552960800667,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 9
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 41,
+                        "time_seconds": 1.7097581317764803,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to RUNNING",
+                        "value": "RUNNING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 41,
+                        "time_seconds": 1.7097581317764803,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 10
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 42,
+                        "time_seconds": 1.7514595496246872,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 11
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 43,
+                        "time_seconds": 1.793160967472894,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 12
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 44,
+                        "time_seconds": 1.8348623853211008,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 13
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 45,
+                        "time_seconds": 1.8765638031693077,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 14
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 46,
+                        "time_seconds": 1.9182652210175146,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 15
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 47,
+                        "time_seconds": 1.9599666388657213,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from RUNNING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 47,
+                        "time_seconds": 1.9599666388657213,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 16
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 48,
+                        "time_seconds": 2.0016680567139282,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to STANDING",
+                        "value": "STANDING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 48,
+                        "time_seconds": 2.0016680567139282,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 17
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 49,
+                        "time_seconds": 2.043369474562135,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from STANDING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 49,
+                        "time_seconds": 2.043369474562135,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 18
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 50,
+                        "time_seconds": 2.085070892410342,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 19
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 51,
+                        "time_seconds": 2.126772310258549,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to RUNNING",
+                        "value": "RUNNING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 51,
+                        "time_seconds": 2.126772310258549,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 20
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 52,
+                        "time_seconds": 2.1684737281067554,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from RUNNING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 52,
+                        "time_seconds": 2.1684737281067554,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 21
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 53,
+                        "time_seconds": 2.2101751459549623,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to RUNNING",
+                        "value": "RUNNING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 53,
+                        "time_seconds": 2.2101751459549623,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 22
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 54,
+                        "time_seconds": 2.2518765638031693,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 23
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 55,
+                        "time_seconds": 2.293577981651376,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 24
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 56,
+                        "time_seconds": 2.335279399499583,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 25
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 57,
+                        "time_seconds": 2.37698081734779,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 26
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 58,
+                        "time_seconds": 2.4186822351959965,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 27
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 59,
+                        "time_seconds": 2.4603836530442034,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 28
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 60,
+                        "time_seconds": 2.5020850708924103,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 29
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 61,
+                        "time_seconds": 2.543786488740617,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 30
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 62,
+                        "time_seconds": 2.585487906588824,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from RUNNING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 62,
+                        "time_seconds": 2.585487906588824,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 31
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 63,
+                        "time_seconds": 2.627189324437031,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 32
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 64,
+                        "time_seconds": 2.6688907422852375,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to STANDING",
+                        "value": "STANDING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 64,
+                        "time_seconds": 2.6688907422852375,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 33
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 65,
+                        "time_seconds": 2.7105921601334444,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from STANDING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 65,
+                        "time_seconds": 2.7105921601334444,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 34
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 66,
+                        "time_seconds": 2.7522935779816513,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 35
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 67,
+                        "time_seconds": 2.793994995829858,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to RUNNING",
+                        "value": "RUNNING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 67,
+                        "time_seconds": 2.793994995829858,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 36
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 68,
+                        "time_seconds": 2.835696413678065,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 37
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 69,
+                        "time_seconds": 2.877397831526272,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 38
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 70,
+                        "time_seconds": 2.9190992493744785,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 39
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 71,
+                        "time_seconds": 2.9608006672226854,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 40
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 72,
+                        "time_seconds": 3.0025020850708923,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 41
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 73,
+                        "time_seconds": 3.0442035029190992,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 42
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 74,
+                        "time_seconds": 3.085904920767306,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 43
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 75,
+                        "time_seconds": 3.127606338615513,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 44
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 76,
+                        "time_seconds": 3.1693077564637195,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 45
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 77,
+                        "time_seconds": 3.2110091743119265,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from RUNNING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 77,
+                        "time_seconds": 3.2110091743119265,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 46
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 78,
+                        "time_seconds": 3.2527105921601334,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 47
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 79,
+                        "time_seconds": 3.2944120100083403,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to STANDING",
+                        "value": "STANDING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 79,
+                        "time_seconds": 3.2944120100083403,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 48
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 80,
+                        "time_seconds": 3.336113427856547,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from STANDING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 80,
+                        "time_seconds": 3.336113427856547,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 49
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 81,
+                        "time_seconds": 3.377814845704754,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 50
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 82,
+                        "time_seconds": 3.4195162635529606,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 51
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 83,
+                        "time_seconds": 3.4612176814011675,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 52
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 84,
+                        "time_seconds": 3.5029190992493744,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to RUNNING",
+                        "value": "RUNNING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 84,
+                        "time_seconds": 3.5029190992493744,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 53
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 85,
+                        "time_seconds": 3.5446205170975813,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 54
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 86,
+                        "time_seconds": 3.586321934945788,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 55
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 87,
+                        "time_seconds": 3.628023352793995,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 56
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 88,
+                        "time_seconds": 3.6697247706422016,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 57
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 89,
+                        "time_seconds": 3.7114261884904085,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 58
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 90,
+                        "time_seconds": 3.7531276063386154,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 59
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 91,
+                        "time_seconds": 3.7948290241868223,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 60
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 92,
+                        "time_seconds": 3.8365304420350292,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from RUNNING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 92,
+                        "time_seconds": 3.8365304420350292,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 61
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 93,
+                        "time_seconds": 3.878231859883236,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 62
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 94,
+                        "time_seconds": 3.9199332777314426,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to STANDING",
+                        "value": "STANDING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 94,
+                        "time_seconds": 3.9199332777314426,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 63
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 95,
+                        "time_seconds": 3.9616346955796495,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 64
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 96,
+                        "time_seconds": 4.0033361134278564,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from STANDING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 96,
+                        "time_seconds": 4.0033361134278564,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 65
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 97,
+                        "time_seconds": 4.045037531276063,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 66
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 98,
+                        "time_seconds": 4.08673894912427,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 67
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 99,
+                        "time_seconds": 4.128440366972477,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to RUNNING",
+                        "value": "RUNNING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 99,
+                        "time_seconds": 4.128440366972477,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 68
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 100,
+                        "time_seconds": 4.170141784820684,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 69
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 101,
+                        "time_seconds": 4.211843202668891,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 70
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 102,
+                        "time_seconds": 4.253544620517098,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 71
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 103,
+                        "time_seconds": 4.295246038365304,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 72
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 104,
+                        "time_seconds": 4.336947456213511,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 73
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 105,
+                        "time_seconds": 4.378648874061718,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 74
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 106,
+                        "time_seconds": 4.420350291909925,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 75
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 107,
+                        "time_seconds": 4.462051709758132,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 76
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 108,
+                        "time_seconds": 4.5037531276063385,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from RUNNING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 108,
+                        "time_seconds": 4.5037531276063385,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 77
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 109,
+                        "time_seconds": 4.545454545454545,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 78
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 110,
+                        "time_seconds": 4.587155963302752,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to STANDING",
+                        "value": "STANDING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 110,
+                        "time_seconds": 4.587155963302752,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 79
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 111,
+                        "time_seconds": 4.628857381150959,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from STANDING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 111,
+                        "time_seconds": 4.628857381150959,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 80
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 112,
+                        "time_seconds": 4.670558798999166,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to STANDING",
+                        "value": "STANDING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 112,
+                        "time_seconds": 4.670558798999166,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 81
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 113,
+                        "time_seconds": 4.712260216847373,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from STANDING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 113,
+                        "time_seconds": 4.712260216847373,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 82
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 114,
+                        "time_seconds": 4.75396163469558,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 83
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 115,
+                        "time_seconds": 4.795663052543786,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 84
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 116,
+                        "time_seconds": 4.837364470391993,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to RUNNING",
+                        "value": "RUNNING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 116,
+                        "time_seconds": 4.837364470391993,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 85
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 117,
+                        "time_seconds": 4.8790658882402,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 86
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 118,
+                        "time_seconds": 4.920767306088407,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 87
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 119,
+                        "time_seconds": 4.962468723936614,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from RUNNING to WALKING",
+                        "value": "WALKING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 119,
+                        "time_seconds": 4.962468723936614,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 88
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 120,
+                        "time_seconds": 5.004170141784821,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 89
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 121,
+                        "time_seconds": 5.045871559633027,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 90
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 122,
+                        "time_seconds": 5.087572977481234,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 91
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 123,
+                        "time_seconds": 5.129274395329441,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 92
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 124,
+                        "time_seconds": 5.170975813177648,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 93
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 125,
+                        "time_seconds": 5.212677231025855,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from WALKING to STANDING",
+                        "value": "STANDING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 125,
+                        "time_seconds": 5.212677231025855,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 94
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 126,
+                        "time_seconds": 5.254378648874062,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 95
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 127,
+                        "time_seconds": 5.2960800667222685,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 96
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 128,
+                        "time_seconds": 5.337781484570475,
+                        "type": "STATE_CHANGE",
+                        "description": "State changed from STANDING to RUNNING",
+                        "value": "RUNNING"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 128,
+                        "time_seconds": 5.337781484570475,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 97
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 129,
+                        "time_seconds": 5.379482902418682,
+                        "type": "GAZE_CHANGE",
+                        "description": "Gaze changed from DOWN to CENTER",
+                        "value": "CENTER"
+                    },
+                    {
+                        "person_id": 1,
+                        "frame": 129,
+                        "time_seconds": 5.379482902418682,
+                        "type": "REPETITIVE_HAND_MOVEMENT",
+                        "description": "Repetitive hand movement detected",
+                        "value": 98
+                    }
+                ]
+            }
+        },
+        "events": [
+            {
+                "person_id": 1,
+                "frame": 31,
+                "time_seconds": 1.292743953294412,
+                "type": "ACTIVITY_CHANGE",
+                "description": "Activity changed from LOW to HIGH",
+                "value": "HIGH"
+            },
+            {
+                "person_id": 1,
+                "frame": 31,
+                "time_seconds": 1.292743953294412,
+                "type": "STATE_CHANGE",
+                "description": "State changed from UNKNOWN to RUNNING",
+                "value": "RUNNING"
+            },
+            {
+                "person_id": 1,
+                "frame": 31,
+                "time_seconds": 1.292743953294412,
+                "type": "GAZE_CHANGE",
+                "description": "Gaze changed from CENTER to DOWN",
+                "value": "DOWN"
+            },
+            {
+                "person_id": 1,
+                "frame": 31,
+                "time_seconds": 1.292743953294412,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 1
+            },
+            {
+                "person_id": 1,
+                "frame": 32,
+                "time_seconds": 1.3344453711426187,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 2
+            },
+            {
+                "person_id": 1,
+                "frame": 33,
+                "time_seconds": 1.3761467889908257,
+                "type": "STATE_CHANGE",
+                "description": "State changed from RUNNING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 33,
+                "time_seconds": 1.3761467889908257,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 3
+            },
+            {
+                "person_id": 1,
+                "frame": 34,
+                "time_seconds": 1.4178482068390326,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to STANDING",
+                "value": "STANDING"
+            },
+            {
+                "person_id": 1,
+                "frame": 34,
+                "time_seconds": 1.4178482068390326,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 4
+            },
+            {
+                "person_id": 1,
+                "frame": 35,
+                "time_seconds": 1.4595496246872393,
+                "type": "STATE_CHANGE",
+                "description": "State changed from STANDING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 35,
+                "time_seconds": 1.4595496246872393,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 5
+            },
+            {
+                "person_id": 1,
+                "frame": 36,
+                "time_seconds": 1.5012510425354462,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 6
+            },
+            {
+                "person_id": 1,
+                "frame": 37,
+                "time_seconds": 1.542952460383653,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 7
+            },
+            {
+                "person_id": 1,
+                "frame": 38,
+                "time_seconds": 1.5846538782318598,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 8
+            },
+            {
+                "person_id": 1,
+                "frame": 39,
+                "time_seconds": 1.6263552960800667,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 9
+            },
+            {
+                "person_id": 1,
+                "frame": 41,
+                "time_seconds": 1.7097581317764803,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to RUNNING",
+                "value": "RUNNING"
+            },
+            {
+                "person_id": 1,
+                "frame": 41,
+                "time_seconds": 1.7097581317764803,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 10
+            },
+            {
+                "person_id": 1,
+                "frame": 42,
+                "time_seconds": 1.7514595496246872,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 11
+            },
+            {
+                "person_id": 1,
+                "frame": 43,
+                "time_seconds": 1.793160967472894,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 12
+            },
+            {
+                "person_id": 1,
+                "frame": 44,
+                "time_seconds": 1.8348623853211008,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 13
+            },
+            {
+                "person_id": 1,
+                "frame": 45,
+                "time_seconds": 1.8765638031693077,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 14
+            },
+            {
+                "person_id": 1,
+                "frame": 46,
+                "time_seconds": 1.9182652210175146,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 15
+            },
+            {
+                "person_id": 1,
+                "frame": 47,
+                "time_seconds": 1.9599666388657213,
+                "type": "STATE_CHANGE",
+                "description": "State changed from RUNNING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 47,
+                "time_seconds": 1.9599666388657213,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 16
+            },
+            {
+                "person_id": 1,
+                "frame": 48,
+                "time_seconds": 2.0016680567139282,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to STANDING",
+                "value": "STANDING"
+            },
+            {
+                "person_id": 1,
+                "frame": 48,
+                "time_seconds": 2.0016680567139282,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 17
+            },
+            {
+                "person_id": 1,
+                "frame": 49,
+                "time_seconds": 2.043369474562135,
+                "type": "STATE_CHANGE",
+                "description": "State changed from STANDING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 49,
+                "time_seconds": 2.043369474562135,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 18
+            },
+            {
+                "person_id": 1,
+                "frame": 50,
+                "time_seconds": 2.085070892410342,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 19
+            },
+            {
+                "person_id": 1,
+                "frame": 51,
+                "time_seconds": 2.126772310258549,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to RUNNING",
+                "value": "RUNNING"
+            },
+            {
+                "person_id": 1,
+                "frame": 51,
+                "time_seconds": 2.126772310258549,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 20
+            },
+            {
+                "person_id": 1,
+                "frame": 52,
+                "time_seconds": 2.1684737281067554,
+                "type": "STATE_CHANGE",
+                "description": "State changed from RUNNING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 52,
+                "time_seconds": 2.1684737281067554,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 21
+            },
+            {
+                "person_id": 1,
+                "frame": 53,
+                "time_seconds": 2.2101751459549623,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to RUNNING",
+                "value": "RUNNING"
+            },
+            {
+                "person_id": 1,
+                "frame": 53,
+                "time_seconds": 2.2101751459549623,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 22
+            },
+            {
+                "person_id": 1,
+                "frame": 54,
+                "time_seconds": 2.2518765638031693,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 23
+            },
+            {
+                "person_id": 1,
+                "frame": 55,
+                "time_seconds": 2.293577981651376,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 24
+            },
+            {
+                "person_id": 1,
+                "frame": 56,
+                "time_seconds": 2.335279399499583,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 25
+            },
+            {
+                "person_id": 1,
+                "frame": 57,
+                "time_seconds": 2.37698081734779,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 26
+            },
+            {
+                "person_id": 1,
+                "frame": 58,
+                "time_seconds": 2.4186822351959965,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 27
+            },
+            {
+                "person_id": 1,
+                "frame": 59,
+                "time_seconds": 2.4603836530442034,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 28
+            },
+            {
+                "person_id": 1,
+                "frame": 60,
+                "time_seconds": 2.5020850708924103,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 29
+            },
+            {
+                "person_id": 1,
+                "frame": 61,
+                "time_seconds": 2.543786488740617,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 30
+            },
+            {
+                "person_id": 1,
+                "frame": 62,
+                "time_seconds": 2.585487906588824,
+                "type": "STATE_CHANGE",
+                "description": "State changed from RUNNING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 62,
+                "time_seconds": 2.585487906588824,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 31
+            },
+            {
+                "person_id": 1,
+                "frame": 63,
+                "time_seconds": 2.627189324437031,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 32
+            },
+            {
+                "person_id": 1,
+                "frame": 64,
+                "time_seconds": 2.6688907422852375,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to STANDING",
+                "value": "STANDING"
+            },
+            {
+                "person_id": 1,
+                "frame": 64,
+                "time_seconds": 2.6688907422852375,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 33
+            },
+            {
+                "person_id": 1,
+                "frame": 65,
+                "time_seconds": 2.7105921601334444,
+                "type": "STATE_CHANGE",
+                "description": "State changed from STANDING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 65,
+                "time_seconds": 2.7105921601334444,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 34
+            },
+            {
+                "person_id": 1,
+                "frame": 66,
+                "time_seconds": 2.7522935779816513,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 35
+            },
+            {
+                "person_id": 1,
+                "frame": 67,
+                "time_seconds": 2.793994995829858,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to RUNNING",
+                "value": "RUNNING"
+            },
+            {
+                "person_id": 1,
+                "frame": 67,
+                "time_seconds": 2.793994995829858,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 36
+            },
+            {
+                "person_id": 1,
+                "frame": 68,
+                "time_seconds": 2.835696413678065,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 37
+            },
+            {
+                "person_id": 1,
+                "frame": 69,
+                "time_seconds": 2.877397831526272,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 38
+            },
+            {
+                "person_id": 1,
+                "frame": 70,
+                "time_seconds": 2.9190992493744785,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 39
+            },
+            {
+                "person_id": 1,
+                "frame": 71,
+                "time_seconds": 2.9608006672226854,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 40
+            },
+            {
+                "person_id": 1,
+                "frame": 72,
+                "time_seconds": 3.0025020850708923,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 41
+            },
+            {
+                "person_id": 1,
+                "frame": 73,
+                "time_seconds": 3.0442035029190992,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 42
+            },
+            {
+                "person_id": 1,
+                "frame": 74,
+                "time_seconds": 3.085904920767306,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 43
+            },
+            {
+                "person_id": 1,
+                "frame": 75,
+                "time_seconds": 3.127606338615513,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 44
+            },
+            {
+                "person_id": 1,
+                "frame": 76,
+                "time_seconds": 3.1693077564637195,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 45
+            },
+            {
+                "person_id": 1,
+                "frame": 77,
+                "time_seconds": 3.2110091743119265,
+                "type": "STATE_CHANGE",
+                "description": "State changed from RUNNING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 77,
+                "time_seconds": 3.2110091743119265,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 46
+            },
+            {
+                "person_id": 1,
+                "frame": 78,
+                "time_seconds": 3.2527105921601334,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 47
+            },
+            {
+                "person_id": 1,
+                "frame": 79,
+                "time_seconds": 3.2944120100083403,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to STANDING",
+                "value": "STANDING"
+            },
+            {
+                "person_id": 1,
+                "frame": 79,
+                "time_seconds": 3.2944120100083403,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 48
+            },
+            {
+                "person_id": 1,
+                "frame": 80,
+                "time_seconds": 3.336113427856547,
+                "type": "STATE_CHANGE",
+                "description": "State changed from STANDING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 80,
+                "time_seconds": 3.336113427856547,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 49
+            },
+            {
+                "person_id": 1,
+                "frame": 81,
+                "time_seconds": 3.377814845704754,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 50
+            },
+            {
+                "person_id": 1,
+                "frame": 82,
+                "time_seconds": 3.4195162635529606,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 51
+            },
+            {
+                "person_id": 1,
+                "frame": 83,
+                "time_seconds": 3.4612176814011675,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 52
+            },
+            {
+                "person_id": 1,
+                "frame": 84,
+                "time_seconds": 3.5029190992493744,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to RUNNING",
+                "value": "RUNNING"
+            },
+            {
+                "person_id": 1,
+                "frame": 84,
+                "time_seconds": 3.5029190992493744,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 53
+            },
+            {
+                "person_id": 1,
+                "frame": 85,
+                "time_seconds": 3.5446205170975813,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 54
+            },
+            {
+                "person_id": 1,
+                "frame": 86,
+                "time_seconds": 3.586321934945788,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 55
+            },
+            {
+                "person_id": 1,
+                "frame": 87,
+                "time_seconds": 3.628023352793995,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 56
+            },
+            {
+                "person_id": 1,
+                "frame": 88,
+                "time_seconds": 3.6697247706422016,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 57
+            },
+            {
+                "person_id": 1,
+                "frame": 89,
+                "time_seconds": 3.7114261884904085,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 58
+            },
+            {
+                "person_id": 1,
+                "frame": 90,
+                "time_seconds": 3.7531276063386154,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 59
+            },
+            {
+                "person_id": 1,
+                "frame": 91,
+                "time_seconds": 3.7948290241868223,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 60
+            },
+            {
+                "person_id": 1,
+                "frame": 92,
+                "time_seconds": 3.8365304420350292,
+                "type": "STATE_CHANGE",
+                "description": "State changed from RUNNING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 92,
+                "time_seconds": 3.8365304420350292,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 61
+            },
+            {
+                "person_id": 1,
+                "frame": 93,
+                "time_seconds": 3.878231859883236,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 62
+            },
+            {
+                "person_id": 1,
+                "frame": 94,
+                "time_seconds": 3.9199332777314426,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to STANDING",
+                "value": "STANDING"
+            },
+            {
+                "person_id": 1,
+                "frame": 94,
+                "time_seconds": 3.9199332777314426,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 63
+            },
+            {
+                "person_id": 1,
+                "frame": 95,
+                "time_seconds": 3.9616346955796495,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 64
+            },
+            {
+                "person_id": 1,
+                "frame": 96,
+                "time_seconds": 4.0033361134278564,
+                "type": "STATE_CHANGE",
+                "description": "State changed from STANDING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 96,
+                "time_seconds": 4.0033361134278564,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 65
+            },
+            {
+                "person_id": 1,
+                "frame": 97,
+                "time_seconds": 4.045037531276063,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 66
+            },
+            {
+                "person_id": 1,
+                "frame": 98,
+                "time_seconds": 4.08673894912427,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 67
+            },
+            {
+                "person_id": 1,
+                "frame": 99,
+                "time_seconds": 4.128440366972477,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to RUNNING",
+                "value": "RUNNING"
+            },
+            {
+                "person_id": 1,
+                "frame": 99,
+                "time_seconds": 4.128440366972477,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 68
+            },
+            {
+                "person_id": 1,
+                "frame": 100,
+                "time_seconds": 4.170141784820684,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 69
+            },
+            {
+                "person_id": 1,
+                "frame": 101,
+                "time_seconds": 4.211843202668891,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 70
+            },
+            {
+                "person_id": 1,
+                "frame": 102,
+                "time_seconds": 4.253544620517098,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 71
+            },
+            {
+                "person_id": 1,
+                "frame": 103,
+                "time_seconds": 4.295246038365304,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 72
+            },
+            {
+                "person_id": 1,
+                "frame": 104,
+                "time_seconds": 4.336947456213511,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 73
+            },
+            {
+                "person_id": 1,
+                "frame": 105,
+                "time_seconds": 4.378648874061718,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 74
+            },
+            {
+                "person_id": 1,
+                "frame": 106,
+                "time_seconds": 4.420350291909925,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 75
+            },
+            {
+                "person_id": 1,
+                "frame": 107,
+                "time_seconds": 4.462051709758132,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 76
+            },
+            {
+                "person_id": 1,
+                "frame": 108,
+                "time_seconds": 4.5037531276063385,
+                "type": "STATE_CHANGE",
+                "description": "State changed from RUNNING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 108,
+                "time_seconds": 4.5037531276063385,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 77
+            },
+            {
+                "person_id": 1,
+                "frame": 109,
+                "time_seconds": 4.545454545454545,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 78
+            },
+            {
+                "person_id": 1,
+                "frame": 110,
+                "time_seconds": 4.587155963302752,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to STANDING",
+                "value": "STANDING"
+            },
+            {
+                "person_id": 1,
+                "frame": 110,
+                "time_seconds": 4.587155963302752,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 79
+            },
+            {
+                "person_id": 1,
+                "frame": 111,
+                "time_seconds": 4.628857381150959,
+                "type": "STATE_CHANGE",
+                "description": "State changed from STANDING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 111,
+                "time_seconds": 4.628857381150959,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 80
+            },
+            {
+                "person_id": 1,
+                "frame": 112,
+                "time_seconds": 4.670558798999166,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to STANDING",
+                "value": "STANDING"
+            },
+            {
+                "person_id": 1,
+                "frame": 112,
+                "time_seconds": 4.670558798999166,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 81
+            },
+            {
+                "person_id": 1,
+                "frame": 113,
+                "time_seconds": 4.712260216847373,
+                "type": "STATE_CHANGE",
+                "description": "State changed from STANDING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 113,
+                "time_seconds": 4.712260216847373,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 82
+            },
+            {
+                "person_id": 1,
+                "frame": 114,
+                "time_seconds": 4.75396163469558,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 83
+            },
+            {
+                "person_id": 1,
+                "frame": 115,
+                "time_seconds": 4.795663052543786,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 84
+            },
+            {
+                "person_id": 1,
+                "frame": 116,
+                "time_seconds": 4.837364470391993,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to RUNNING",
+                "value": "RUNNING"
+            },
+            {
+                "person_id": 1,
+                "frame": 116,
+                "time_seconds": 4.837364470391993,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 85
+            },
+            {
+                "person_id": 1,
+                "frame": 117,
+                "time_seconds": 4.8790658882402,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 86
+            },
+            {
+                "person_id": 1,
+                "frame": 118,
+                "time_seconds": 4.920767306088407,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 87
+            },
+            {
+                "person_id": 1,
+                "frame": 119,
+                "time_seconds": 4.962468723936614,
+                "type": "STATE_CHANGE",
+                "description": "State changed from RUNNING to WALKING",
+                "value": "WALKING"
+            },
+            {
+                "person_id": 1,
+                "frame": 119,
+                "time_seconds": 4.962468723936614,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 88
+            },
+            {
+                "person_id": 1,
+                "frame": 120,
+                "time_seconds": 5.004170141784821,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 89
+            },
+            {
+                "person_id": 1,
+                "frame": 121,
+                "time_seconds": 5.045871559633027,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 90
+            },
+            {
+                "person_id": 1,
+                "frame": 122,
+                "time_seconds": 5.087572977481234,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 91
+            },
+            {
+                "person_id": 1,
+                "frame": 123,
+                "time_seconds": 5.129274395329441,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 92
+            },
+            {
+                "person_id": 1,
+                "frame": 124,
+                "time_seconds": 5.170975813177648,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 93
+            },
+            {
+                "person_id": 1,
+                "frame": 125,
+                "time_seconds": 5.212677231025855,
+                "type": "STATE_CHANGE",
+                "description": "State changed from WALKING to STANDING",
+                "value": "STANDING"
+            },
+            {
+                "person_id": 1,
+                "frame": 125,
+                "time_seconds": 5.212677231025855,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 94
+            },
+            {
+                "person_id": 1,
+                "frame": 126,
+                "time_seconds": 5.254378648874062,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 95
+            },
+            {
+                "person_id": 1,
+                "frame": 127,
+                "time_seconds": 5.2960800667222685,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 96
+            },
+            {
+                "person_id": 1,
+                "frame": 128,
+                "time_seconds": 5.337781484570475,
+                "type": "STATE_CHANGE",
+                "description": "State changed from STANDING to RUNNING",
+                "value": "RUNNING"
+            },
+            {
+                "person_id": 1,
+                "frame": 128,
+                "time_seconds": 5.337781484570475,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 97
+            },
+            {
+                "person_id": 1,
+                "frame": 129,
+                "time_seconds": 5.379482902418682,
+                "type": "GAZE_CHANGE",
+                "description": "Gaze changed from DOWN to CENTER",
+                "value": "CENTER"
+            },
+            {
+                "person_id": 1,
+                "frame": 129,
+                "time_seconds": 5.379482902418682,
+                "type": "REPETITIVE_HAND_MOVEMENT",
+                "description": "Repetitive hand movement detected",
+                "value": 98
+            }
+        ]
+    }
+}

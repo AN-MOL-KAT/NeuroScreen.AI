@@ -1,0 +1,100 @@
+{
+  "audio_present": true,
+  "acoustic_43_features": {
+    "file_name": "extracted_audio.wav",
+    "duration_seconds": 22.208,
+    "rms_mean": 0.012864421121776104,
+    "rms_std": 0.015511640347540379,
+    "zcr_mean": 0.04835106860632184,
+    "zcr_std": 0.027933088530774905,
+    "spectral_centroid_mean": 1256.779909244502,
+    "spectral_centroid_std": 395.8188539912834,
+    "spectral_bandwidth_mean": 1619.391918662811,
+    "spectral_bandwidth_std": 303.43199197339436,
+    "spectral_rolloff_mean": 2693.506701239224,
+    "spectral_rolloff_std": 991.5500215449979,
+    "mfcc_1_mean": -402.26776123046875,
+    "mfcc_1_std": 47.627159118652344,
+    "mfcc_2_mean": 121.07026672363281,
+    "mfcc_2_std": 22.543073654174805,
+    "mfcc_3_mean": 9.63963508605957,
+    "mfcc_3_std": 15.055726051330566,
+    "mfcc_4_mean": 31.313400268554688,
+    "mfcc_4_std": 12.84963607788086,
+    "mfcc_5_mean": 10.093050956726074,
+    "mfcc_5_std": 10.578784942626953,
+    "mfcc_6_mean": 10.615753173828125,
+    "mfcc_6_std": 8.531946182250977,
+    "mfcc_7_mean": -4.403317451477051,
+    "mfcc_7_std": 11.371036529541016,
+    "mfcc_8_mean": 1.8501392602920532,
+    "mfcc_8_std": 12.152665138244629,
+    "mfcc_9_mean": -0.21853819489479065,
+    "mfcc_9_std": 7.1256184577941895,
+    "mfcc_10_mean": -0.9745153188705444,
+    "mfcc_10_std": 7.875326156616211,
+    "mfcc_11_mean": 2.1096413135528564,
+    "mfcc_11_std": 5.392954349517822,
+    "mfcc_12_mean": -1.599541425704956,
+    "mfcc_12_std": 4.950854301452637,
+    "mfcc_13_mean": 3.056297779083252,
+    "mfcc_13_std": 6.515093803405762,
+    "contrast_1_mean": 22.736435569687202,
+    "contrast_2_mean": 12.609022154548422,
+    "contrast_3_mean": 16.818840082581794,
+    "contrast_4_mean": 14.34326766196775,
+    "contrast_5_mean": 15.543135016143244,
+    "contrast_6_mean": 15.867370122446546,
+    "contrast_7_mean": 64.58513781870919
+  },
+  "time_series_summary": {
+    "pitch": {
+      "value": 151.66217430368374,
+      "label": "Typical",
+      "unit": "Hz"
+    },
+    "loudness": {
+      "value": -44.88093363384034,
+      "label": "Low",
+      "unit": "dBFS"
+    },
+    "speech_activity": {
+      "value": 0.36248872858431014,
+      "label": "36% active",
+      "unit": "voice activity"
+    },
+    "spectral_centroid": {
+      "value": 1219.992765979059,
+      "label": "Typical",
+      "unit": "Hz"
+    },
+    "zero_crossing_rate": {
+      "value": 0.056338028169014086,
+      "label": "Typical",
+      "unit": "rate"
+    }
+  },
+  "cnn_prediction": {
+    "predicted_class": "Normal",
+    "confidence": 0.4925,
+    "probabilities": {
+      "ADHD_like": 2.86,
+      "Autism_like": 47.89,
+      "Normal": 49.25
+    }
+  },
+  "kmeans_prediction": {
+    "acoustic_profile": "ADHD-like",
+    "confidence": 0.5,
+    "reason": "More dynamic speech energy and spectral variation",
+    "three_category_label": "Normal"
+  },
+  "graph_paths": {
+    "mel_spectrogram": "C:\\Users\\dahal\\OneDrive\\Desktop\\gait_neuro_detection\\outputs\\audio\\graphs\\mel_spectrogram.png",
+    "pitch_contour": "C:\\Users\\dahal\\OneDrive\\Desktop\\gait_neuro_detection\\outputs\\audio\\graphs\\pitch_contour.png",
+    "loudness_envelope": "C:\\Users\\dahal\\OneDrive\\Desktop\\gait_neuro_detection\\outputs\\audio\\graphs\\loudness_envelope.png",
+    "speech_activity": "C:\\Users\\dahal\\OneDrive\\Desktop\\gait_neuro_detection\\outputs\\audio\\graphs\\speech_activity.png",
+    "spectral_centroid": "C:\\Users\\dahal\\OneDrive\\Desktop\\gait_neuro_detection\\outputs\\audio\\graphs\\spectral_centroid.png",
+    "zero_crossing_rate": "C:\\Users\\dahal\\OneDrive\\Desktop\\gait_neuro_detection\\outputs\\audio\\graphs\\zero_crossing_rate.png"
+  }
+}

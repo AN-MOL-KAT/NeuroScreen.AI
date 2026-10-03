@@ -1,0 +1,67 @@
+{
+  "clinical_15_features": {
+    "Walking_Speed_m_s": 0.636,
+    "Cadence_steps_min": 52.63,
+    "Step_Length_cm": 72.46,
+    "Stride_Length_cm": 144.93,
+    "Step_Time_s": 0.601,
+    "Gait_Cycle_Time_s": 1.201,
+    "Stance_Time_s": 0.721,
+    "Swing_Time_s": 0.48,
+    "Double_Support_Time_s": 0.24,
+    "Step_Width_cm": 25.0,
+    "Toe_Out_Angle_deg": 0.0,
+    "Stride_Time_CV_percent": 12.88,
+    "Stride_Length_CV_percent": 11.82,
+    "Step_Length_CV_percent": 12.44,
+    "Velocity_CV_percent": 48.61
+  },
+  "kinematic_biomarkers": {
+    "start_point_px": [
+      0,
+      222
+    ],
+    "end_point_px": [
+      765,
+      189
+    ],
+    "start_frame": 0,
+    "walking_distance_m": 4.35,
+    "net_displacement_m": 3.9,
+    "walking_time_s": 6.84,
+    "number_of_steps": 6,
+    "cadence_spm": 52.63,
+    "walking_speed_mps": 0.64,
+    "gait_cycle_time_s": 1.2,
+    "stride_length_m": 1.45,
+    "step_length_m": 0.72,
+    "stance_time_s": 0.72,
+    "swing_time_s": 0.48,
+    "toe_strike_ratio": 0.0,
+    "mean_contact_pitch_deg": 0.0,
+    "knee_rom_mean_deg": 40.28,
+    "hip_rom_mean_deg": 163.63,
+    "arm_carriage_elevation": 0.024,
+    "arm_swing_asymmetry_pct": 0.46,
+    "stride_time_cv_pct": 12.88,
+    "step_length_cv_pct": 12.44,
+    "velocity_cv_pct": 48.61,
+    "upper_body_jerk_mean": 25.01,
+    "path_tortuosity": 1.209,
+    "postural_sway_velocity": 0.825
+  },
+  "model_prediction": {
+    "predicted_class": "ASD",
+    "confidence_pct": 60.54,
+    "probabilities": {
+      "ADHD": 39.46,
+      "ASD": 60.54,
+      "Normal": 0.0
+    }
+  },
+  "graph_paths": {
+    "trajectory_2d": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\gait\\graphs\\gait_trajectory_2d.png",
+    "cumulative_distance": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\gait\\graphs\\gait_cumulative_distance.png",
+    "parameters_summary": "C:\\Users\\anmol joshi\\Downloads\\README\\outputs\\gait\\graphs\\gait_parameters_summary.png"
+  }
+}
